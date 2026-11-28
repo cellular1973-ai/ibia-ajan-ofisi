@@ -513,6 +513,7 @@ ONAY.pending.push({task:"RFID depo sistemi teklif taslağı",ag:AG[10],at:3});
 log("Prof. Dr. Adnan Kaya → <em>ARDA · PEMF Mühendisi (DEMA)</em>: Helmholtz bobin alan haritasını çıkar");
 requestAnimationFrame(frame);
 if(window.__GUNLUK)applyDaily(window.__GUNLUK);
+fetch("data.json?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.departmanlar&&(!window.__GUNLUK||d.tarih>=window.__GUNLUK.tarih))applyDaily(d)}).catch(()=>{});
 })();
 </script>
 
