@@ -180,7 +180,7 @@ const DEPTS=[
  {id:"arge",i:0,j:0,name:"Ar-Ge & Mühendislik",short:"Ar-Ge",color:"#D9534F",tag:"@arge",
   desc:"Tasarım, test ve ölçüm analizi.",
   agents:[
-   {name:"ARDA · PEMF Mühendisi (DEMA)",nick:"ARDA",color:"#D9534F",hair:"#2B1D16",tasks:[["Helmholtz bobin alan haritasını çıkar"],["NiTi esnek bobin endüktansını ölç"],["DEMA-PODO-Vet test protokolünü güncelle"]]},
+   {name:"DİLEK · PEMF Mühendisi (DEMA)",nick:"DİLEK",long:1,color:"#D9534F",hair:"#2B1D16",tasks:[["Helmholtz bobin alan haritasını çıkar"],["NiTi esnek bobin endüktansını ölç"],["DEMA-PODO-Vet test protokolünü güncelle"]]},
    {name:"JANSET · RF & Anten Mühendisi",nick:"JANSET",long:1,color:"#E07B39",hair:"#121212",tasks:[["Faz kontrollü RFID anten ağırlıklarını hesapla"],["Horn anten S11 ölçümünü işle"],["UHF kapı istasyonu okuma oranını raporla"]]},
    {name:"İHSAN · Gömülü Sistem & PCB",nick:"İHSAN",color:"#B8434F",hair:"#3A2A1E",tasks:[["Kontrol kartı firmware'ini güncelle"],["LED panel PCB'sinde DRC kontrolü yap"],["MQTT sensör kiti saha test planını yaz"]]}]},
  {id:"hibe",i:1,j:0,name:"Proje & Hibe",short:"Proje & Hibe",color:"#C2477F",tag:"@hibe",
@@ -510,7 +510,7 @@ layout();select(null);
 // warm start so the first frame already shows activity
 [[0,0],[2,1],[6,0],[13,1]].forEach(([n,c],m)=>{const a=AG[n];if(!a)return;a.state="work";a.cur=c%a.tasks.length;a.prog=0.15+m*0.2;a.dur=5;});
 ONAY.pending.push({task:"RFID depo sistemi teklif taslağı",ag:AG[10],at:3});
-log("Prof. Dr. Adnan Kaya → <em>ARDA · PEMF Mühendisi (DEMA)</em>: Helmholtz bobin alan haritasını çıkar");
+log("Prof. Dr. Adnan Kaya → <em>DİLEK · PEMF Mühendisi (DEMA)</em>: Helmholtz bobin alan haritasını çıkar");
 requestAnimationFrame(frame);
 if(window.__GUNLUK)applyDaily(window.__GUNLUK);
 fetch("data.json?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.departmanlar&&(!window.__GUNLUK||d.tarih>=window.__GUNLUK.tarih))applyDaily(d)}).catch(()=>{});
